@@ -1,7 +1,8 @@
 
 package jUnitTesting;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.sql.SQLException;
 
@@ -10,7 +11,7 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
 import database.Database;
-import guiCurator.*;
+import gui.curator.ControllerCurator;
 
 /**
  * Tests the visibility settings for curator experience statistics.

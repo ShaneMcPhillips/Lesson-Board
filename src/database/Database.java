@@ -21,7 +21,7 @@ import entityClasses.LessonsLearnedList;
 import entityClasses.TeammateEffort;
 import entityClasses.User;
 import entityClasses.User.Role;
-import lessons.LessonsEvaluator;
+import evaluationTesting.LessonsEvaluator;
 
 /*******
  * <p>

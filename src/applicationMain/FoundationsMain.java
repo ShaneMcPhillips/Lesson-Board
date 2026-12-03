@@ -116,11 +116,11 @@ public class FoundationsMain extends Application {
 		// and password using a special start you page.
 		if (database.isDatabaseEmpty()) {
 			// This is a first use, so have the user set up the admin account
-			guiFirstAdmin.ViewFirstAdmin.displayFirstAdmin(theStage);	
+			gui.admin.firstAccount.ViewFirstAdmin.displayFirstAdmin(theStage);	
 		}
 		else
 			// This is not a first use, so set up for the user to log in or create a new account
-			guiUserLogin.ViewUserLogin.displayUserLogin(theStage);
+			gui.userLogin.ViewUserLogin.displayUserLogin(theStage);
 		
 		// With the JavaFX pages set up, this thread of the execution comes to an end.
 	}
